@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#d6d3d0" />
+    <title>DREAM ARCHIVE — 나만의 꿈 아카이브</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-theme="lavender">
+    <svg class="svg-defs" aria-hidden="true" focusable="false">
+      <symbol id="witch-cat" viewBox="0 0 64 64">
+        <circle cx="32" cy="32" r="31" fill="#eee9f7" />
+        <path d="M10 28 13 8l15 16m13 0L53 8l2 21" fill="#211e27" stroke="#211e27" stroke-linejoin="round" stroke-width="2" />
+        <path d="m14 22 1-8 8 9m26-1-1-8-8 9" fill="#a77caa" />
+        <path d="m20 20 13-15 10 16c-7-3-15-3-23-1Z" fill="#59427f" stroke="#211e27" stroke-linejoin="round" stroke-width="1.5" />
+        <path d="M16 20c9-3 22-3 32 1l-1 4c-10-3-20-3-30 0Z" fill="#8065ad" stroke="#211e27" stroke-linejoin="round" stroke-width="1.5" />
+        <path d="M13 26 19 23l7 3h12l7-3 6 3-2 18c-1 9-8 14-17 14s-16-5-17-14Z" fill="#211e27" />
+        <path d="M18 35c3-5 9-5 13 0-4 5-10 5-13 0Zm15 0c4-5 10-5 13 0-3 5-9 5-13 0Z" fill="#e8c984" />
+        <ellipse cx="25" cy="35" rx="1.4" ry="3" fill="#211e27" />
+        <ellipse cx="39" cy="35" rx="1.4" ry="3" fill="#211e27" />
+        <path d="M21 43c3-3 7-3 11 0-2 4-4 5-6 5s-4-1-5-5Zm11 0c4-3 8-3 11 0-1 4-3 5-5 5s-4-1-6-5Z" fill="#e9e1eb" />
+        <path d="m29 42 3-2 3 2-3 3Z" fill="#d58d9b" />
+        <path d="m32 45-4 3m4-3 4 3M23 44l-9-2m9 5-9 1m27-4 9-2m-9 5 9 1" fill="none" stroke="#d8c8dd" stroke-linecap="round" stroke-width="1" />
+      </symbol>
+      <symbol id="icon-record" viewBox="0 0 24 24">
+        <path d="M7 3.8h7l4 4V20H6V4.8a1 1 0 0 1 1-1Zm7 0v4h4m-6 3.5v6m-3-3h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="icon-calendar" viewBox="0 0 24 24">
+        <rect x="4" y="5.5" width="16" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="1.7" />
+        <path d="M8 3.5v4m8-4v4M4 10h16M8 13.5h.01M12 13.5h.01M16 13.5h.01M8 17h.01M12 17h.01" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+      </symbol>
+      <symbol id="icon-analysis" viewBox="0 0 24 24">
+        <path d="M4 19.5h16M6.5 17v-4m5 4V6m5 11V9m-10 1.5 5-4 5 2 3-4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="6.5" cy="10.5" r="1.2" fill="currentColor" /><circle cx="11.5" cy="6.5" r="1.2" fill="currentColor" /><circle cx="16.5" cy="8.5" r="1.2" fill="currentColor" />
+      </symbol>
+      <symbol id="icon-interpretation" viewBox="0 0 24 24">
+        <path d="m12 3 1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6-5.6-1.9 5.6-1.9L12 3Zm6.5 12v5m-2.5-2.5h5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="icon-archive" viewBox="0 0 24 24">
+        <path d="M5 4.5h12a2 2 0 0 1 2 2v13H7a2 2 0 0 1-2-2v-13Zm0 2H4a1 1 0 0 0-1 1v10a2 2 0 0 0 2 2m4-11h7m-7 4h7m-7 4h5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="icon-ai-warning" viewBox="0 0 24 24">
+        <path d="M12 2.8a9.2 9.2 0 1 0 9.2 9.2c0-.7-.1-1.3-.2-1.9a7.3 7.3 0 0 1-9.2-7.3Z" fill="#8065ad" />
+        <path d="m18.7 3 .7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7.7-1.8Z" fill="#d58d9b" />
+        <circle cx="9.5" cy="13" r="1" fill="#fff" /><circle cx="14" cy="13" r="1" fill="#fff" />
+        <path d="M10 16.3c1.2 1 2.4 1 3.6 0" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="1.2" />
+      </symbol>
+    </svg>
+    <section class="auth-screen" id="auth-screen" aria-labelledby="auth-title" hidden>
+      <div class="auth-brand"><span class="brand-mark">☾</span><span class="brand-name">DREAM<span>ARCHIVE</span></span></div>
+      <div class="auth-card">
+        <p class="eyebrow">YOUR PERSONAL DREAM JOURNAL</p>
+        <h1 id="auth-title">꿈을 기록하고<br /><span>나를 발견해 보세요</span></h1>
+        <p class="auth-intro">나만의 꿈 아카이브에 오신 걸 환영해요.</p>
+        <div class="auth-tabs" role="tablist">
+          <button type="button" class="auth-tab active" data-auth-tab="login">로그인</button>
+          <button type="button" class="auth-tab" data-auth-tab="signup">회원가입</button>
+        </div>
+        <form id="login-form" class="auth-form">
+          <label for="login-username">아이디</label>
+          <input id="login-username" name="username" autocomplete="username" minlength="3" maxlength="24" required />
+          <label for="login-password">비밀번호</label>
+          <input id="login-password" name="password" type="password" autocomplete="current-password" required />
+          <p class="form-error" id="login-error" role="alert"></p>
+          <button class="button button-primary auth-submit" type="submit">로그인하고 꿈 기록하기 <span>→</span></button>
+        </form>
+        <form id="signup-form" class="auth-form" hidden>
+          <label for="signup-nickname">닉네임</label>
+          <input id="signup-nickname" name="nickname" maxlength="32" autocomplete="nickname" required />
+          <label for="signup-username">아이디 <small>영문·숫자·밑줄, 3~24자</small></label>
+          <input id="signup-username" name="username" minlength="3" maxlength="24" pattern="[A-Za-z0-9_]{3,24}" autocomplete="username" required />
+          <label for="signup-password">비밀번호 <small>8자 이상</small></label>
+          <input id="signup-password" name="password" type="password" minlength="8" maxlength="128" autocomplete="new-password" required />
+          <label for="signup-confirm">비밀번호 확인</label>
+          <input id="signup-confirm" name="confirmPassword" type="password" minlength="8" maxlength="128" autocomplete="new-password" required />
+          <label class="demo-opt-in"><input id="include-demo" type="checkbox" checked /> 화면 미리보기용 샘플 꿈 기록 18개 추가</label>
+          <p class="form-error" id="signup-error" role="alert"></p>
+          <button class="button button-primary auth-submit" type="submit">아카이브 만들기 <span>→</span></button>
+        </form>
+        <p class="auth-privacy">계정과 꿈 기록은 서비스 데이터베이스에 저장됩니다.</p>
+      </div>
+      <span class="auth-decoration decoration-one">✧</span><span class="auth-decoration decoration-two">☾</span>
+    </section>
+
+    <div class="app-shell" id="app-shell" hidden>
+      <aside class="sidebar" aria-label="주 메뉴">
+        <a class="brand" href="#" data-view-link="home" aria-label="DREAM ARCHIVE 홈">
+          <span class="brand-mark" aria-hidden="true">☾</span>
+          <span class="brand-name">DREAM<span>ARCHIVE</span></span>
+        </a>
+        <div class="sidebar-label">MY DREAM SPACE</div>
+        <nav class="main-nav">
+          <button class="nav-item active" data-view="home"><span class="nav-icon"><svg class="nav-home-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3.5 10 8.5-7 8.5 7v10.5H14v-6h-4v6H3.5Z" /></svg></span>홈</button>
+          <button class="nav-item" data-view="record"><span class="nav-icon"><svg class="nav-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-record"></use></svg></span>꿈 기록</button>
+          <button class="nav-item" data-view="calendar"><span class="nav-icon"><svg class="nav-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-calendar"></use></svg></span>꿈 달력</button>
+          <button class="nav-item" data-view="analysis"><span class="nav-icon"><svg class="nav-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-analysis"></use></svg></span>꿈 분석</button>
+          <button class="nav-item" data-view="interpretation"><span class="nav-icon"><svg class="nav-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-interpretation"></use></svg></span>AI 해몽</button>
+          <button class="nav-item" data-view="archive"><span class="nav-icon"><svg class="nav-svg" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-archive"></use></svg></span>내 기록</button>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="streak-card"><span class="streak-icon">☾</span><div><strong>꿈을 기록해 보세요</strong><p>작은 기록이 패턴이 됩니다.</p></div></div>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <div class="breadcrumb"><span>나의 공간</span><span class="crumb-slash">/</span><strong id="current-page-label">홈</strong></div>
+          <div class="topbar-actions"><span class="today-label" id="today-label"><time id="today-date-full" class="today-date-full"></time><time id="today-date-compact" class="today-date-compact"></time><time id="today-time" class="today-time"></time></span><button class="header-profile" data-go="profile" type="button" aria-label="마이페이지"><span class="top-avatar" id="header-avatar">D</span><span>마이페이지</span></button></div>
+        </header>
+
+        <div class="page-content">
+          <section class="view active" id="view-home">
+            <div class="welcome-row">
+              <div><p class="eyebrow">YOUR PERSONAL DREAM JOURNAL</p><h1><span id="welcome-nickname">나</span>님의 꿈을 모아<br /><span>나를 발견하는 시간</span></h1><p class="welcome-description">어젯밤의 꿈은 어땠나요? 기억나는 순간부터 천천히 기록해 보세요.</p></div>
+              <button class="button button-primary" data-go="record"><span>＋</span> 꿈 기록하기</button>
+            </div>
+            <div class="stats-grid">
+              <article class="stat-card"><div class="stat-top"><span>전체 꿈 기록</span><span class="stat-icon lavender">☾</span></div><div class="stat-value"><strong id="total-dreams">0</strong><span>개</span></div><p class="stat-note">나의 꿈 아카이브</p></article>
+              <article class="stat-card"><div class="stat-top"><span>이번 달 기록</span><span class="stat-icon peach">▦</span></div><div class="stat-value"><strong id="month-dreams">0</strong><span>개</span></div><p class="stat-note">꾸준히 기록해 보세요</p></article>
+              <article class="stat-card"><div class="stat-top"><span>자주 느낀 감정</span><span class="stat-icon mint">♡</span></div><div class="stat-value"><strong id="top-emotion">—</strong></div><p class="stat-note">내 꿈속 감정 흐름</p></article>
+            </div>
+            <div class="dashboard-grid">
+              <section class="panel recent-panel">
+                <div class="panel-heading"><div><p class="eyebrow">RECENT MEMORIES</p><h2>최근 꿈 기록</h2></div><button class="text-button" data-go="archive">전체 보기 <span>→</span></button></div>
+                <section class="ai-reflection" id="ai-reflection" aria-live="polite">
+                  <svg class="cat-avatar" role="img" aria-label="마녀 고양이 묘월"><use href="#witch-cat"></use></svg><div class="ai-reflection-copy"><p id="ai-summary">꿈을 기록하면 묘월이 먼저 펼쳐보겠네.</p><span id="ai-status" class="ai-status"><span class="ai-status-light" aria-hidden="true">✦</span><svg class="ai-state-icon" hidden aria-label="AI 연결 문제"><use href="#icon-ai-warning"></use></svg><span class="ai-status-text">별길을 살피는 중이네</span></span></div>
+                  <button class="icon-retry" id="summary-retry" type="button" aria-label="요약 다시 요청">↻</button>
+                </section>
+                <div id="recent-dreams" class="recent-list"></div>
+              </section>
+              <section class="panel insight-panel">
+                <div class="panel-heading"><div><p class="eyebrow">MOOD TRACKER</p><h2>꿈속 감정</h2></div><span class="period-badge">최근 7일</span></div>
+                <div class="mood-chart" id="home-mood-chart" aria-label="최근 7일 감정 기록 현황"></div>
+                <p id="home-mood-detail" class="chart-selection" role="status" aria-live="polite" hidden></p>
+                <div class="chart-legend"><span><i class="legend-dot"></i>감정 기록</span><span class="muted">기록한 감정 수</span></div>
+              </section>
+            </div>
+            <section class="panel bottom-panel"><div class="bottom-copy"><span class="sparkle">✧</span><div><p class="eyebrow">A LITTLE REFLECTION</p><h2>꿈은 마음이 보내는 작은 편지일지도 몰라요.</h2><p>정답을 찾기보다, 꿈을 꾸었을 때의 감정과 경험을 함께 돌아보세요.</p></div></div><button class="button button-outline" data-go="interpretation">꿈 이야기 나누기 <span>→</span></button></section>
+          </section>
+
+          <section class="view" id="view-record">
+            <div class="page-heading"><p class="eyebrow">DREAM JOURNAL</p><h1>꿈 기록</h1><p>기억나는 장면과 감정을 적어 보세요. 정확한 시간이 아니어도 괜찮아요.</p></div>
+            <form id="dream-form" class="panel dream-form">
+              <div class="form-grid">
+                <div><label class="field-label" for="dream-date">꿈을 꾼 날짜</label><input id="dream-date" name="date" type="date" required /></div>
+                <div><label class="field-label" for="dream-time">꿈을 꾼 시간</label><div class="time-input-row"><input id="dream-time" name="time" type="time" /><label class="unknown-time"><input id="time-unknown" name="timeUnknown" type="checkbox" /> 시간 모름</label></div></div>
+              </div>
+              <label class="field-label" for="dream-title">꿈 제목 <span class="optional">선택 · 최대 20자</span></label>
+              <input id="dream-title" name="title" type="text" maxlength="20" placeholder="꿈을 한 문장으로 표현해 보세요" />
+              <div id="dream-title-counter" class="character-counter" aria-live="polite">0/20</div>
+              <label class="field-label" for="dream-content-editor">꿈 내용</label>
+              <div id="dream-editor-toolbar" class="rich-editor-toolbar" role="toolbar" aria-label="꿈 내용 서식">
+                <button class="editor-tool" type="button" data-format="bold" aria-label="굵게" title="굵게"><strong>B</strong></button>
+                <button class="editor-tool" type="button" data-format="italic" aria-label="이탤릭" title="이탤릭"><em>I</em></button>
+                <button class="editor-tool" type="button" data-format="strikeThrough" aria-label="취소선" title="취소선"><s>S</s></button>
+                <button class="editor-tool" type="button" data-format="underline" aria-label="밑줄" title="밑줄"><u>U</u></button>
+                <label class="editor-color" for="dream-text-color">글자 색<input id="dream-text-color" type="color" value="#49464f" aria-label="글자 색 선택" /></label>
+                <select id="dream-font-size" class="editor-font-size" aria-label="글자 크기"><option value="14px">14px</option><option value="16px" selected>16px</option><option value="20px">20px</option><option value="24px">24px</option></select>
+                <button class="editor-tool" type="button" data-format="formatBlock" data-format-value="blockquote" aria-label="인용문" title="인용문">❝</button>
+                <button class="editor-tool editor-photo" id="dream-photo-button" type="button" aria-label="사진 첨부" title="사진 첨부">사진 첨부</button>
+                <input id="dream-photo-input" type="file" accept="image/png,image/jpeg,image/webp" multiple hidden />
+              </div>
+              <div id="dream-content-editor" class="rich-editor" contenteditable="true" role="textbox" aria-multiline="true" aria-label="꿈 내용" aria-describedby="dream-content-help dream-content-counter" data-placeholder="기억나는 장면, 등장인물, 장소, 사건을 자유롭게 적어 보세요."></div>
+              <div class="rich-editor-footer"><span id="dream-content-help">굵게·기울임·색상·인용문·사진 등을 사용할 수 있어요.</span><span id="dream-content-counter" class="character-counter" role="status" aria-live="polite">0/5000</span></div>
+              <div class="field-label emotion-label">꿈속 감정 <span class="optional">검색하거나 직접 추가할 수 있어요</span></div>
+              <input id="emotion-search" class="emotion-search" type="search" placeholder="감정 검색..." aria-label="감정 검색" />
+              <div id="emotion-options" class="emotion-options"></div>
+              <div class="custom-emotion-row"><input id="custom-emotion" type="text" maxlength="40" placeholder="목록에 없는 감정 직접 추가" /><button class="button button-soft" id="add-emotion" type="button">감정 추가</button></div>
+              <div id="custom-emotions" class="custom-emotions"></div>
+              <div class="form-footer"><span id="save-message" role="status"></span><button class="button button-primary" type="submit">기록 저장하기 <span>→</span></button></div>
+            </form>
+          </section>
+
+          <section class="view" id="view-calendar">
+            <div class="page-heading"><p class="eyebrow">DREAM CALENDAR</p><h1>꿈 달력</h1><p>연도와 월을 이동하고 날짜를 골라 꿈 기록을 확인해 보세요.</p></div>
+            <section class="panel calendar-panel">
+              <div class="calendar-controls"><label>연도 <input id="calendar-year" type="number" min="1900" max="2100" /></label><label>월 <select id="calendar-month-select"></select></label><label>일 <select id="calendar-day-select"></select></label><button class="button button-soft" id="calendar-go" type="button">날짜로 이동</button></div>
+              <div class="calendar-heading"><button class="calendar-arrow" id="calendar-prev" aria-label="이전 달">‹</button><h2 id="calendar-month"></h2><button class="calendar-arrow" id="calendar-next" aria-label="다음 달">›</button></div>
+              <div class="calendar-grid calendar-weekdays"><span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span></div>
+              <div class="calendar-grid calendar-days" id="calendar-days"></div>
+              <div class="calendar-legend"><i></i>꿈 기록이 있는 날 <span id="calendar-count"></span></div>
+            </section>
+            <section class="panel calendar-detail"><p class="eyebrow">SELECTED DAY</p><h2 id="selected-date-title">날짜를 선택해 주세요</h2><div id="selected-day-dreams" class="selected-day-dreams"></div></section>
+          </section>
+
+          <section class="view" id="view-analysis">
+            <div class="page-heading"><p class="eyebrow">DREAM INSIGHTS</p><h1>꿈 분석</h1><p>선택한 기간의 반복 소재, 감정 비율, 기록 변화를 시각화합니다.</p></div>
+            <div id="analysis-overview" class="analysis-options">
+              <button class="analysis-option" data-analysis="themes" type="button"><span class="stat-icon lavender">▥</span><span><strong>반복 소재</strong><small>꿈에 자주 나타나는 장면과 상징</small></span><span class="analysis-option-arrow">→</span></button>
+              <button class="analysis-option" data-analysis="emotions" type="button"><span class="stat-icon peach">◉</span><span><strong>감정 흐름</strong><small>꿈속에서 자주 느끼는 감정의 비율</small></span><span class="analysis-option-arrow">→</span></button>
+              <button class="analysis-option" data-analysis="evolution" type="button"><span class="stat-icon mint">↗</span><span><strong>꿈의 변화</strong><small>날짜에 따라 달라지는 기록의 흐름</small></span><span class="analysis-option-arrow">→</span></button>
+            </div>
+            <section id="analysis-detail" hidden>
+              <button class="analysis-back" id="analysis-back" type="button">← 분석 항목으로</button>
+              <section class="panel analysis-toolbar">
+                <h2 id="analysis-detail-title">반복 소재</h2>
+                <label for="analysis-range">분석 기간</label>
+                <select id="analysis-range"><option value="7">최근 7일</option><option value="30">최근 30일</option><option value="90">최근 3개월</option><option value="365">최근 1년</option><option value="730">최근 2년</option><option value="1825">최근 5년</option><option value="all">전체 기록</option><option value="custom">직접 날짜 선택</option></select>
+                <div id="custom-range" class="custom-range" hidden><label>시작 <input id="analysis-start" type="date" /></label><label>종료 <input id="analysis-end" type="date" /></label></div>
+                <button class="button button-primary" id="run-analysis" type="button">다시 살펴보기 <span>↻</span></button>
+                <span id="analysis-status" class="analysis-status" role="status"><svg class="ai-state-icon" hidden aria-label="AI 연결 문제"><use href="#icon-ai-warning"></use></svg><span class="ai-status-text">기록을 바탕으로 살펴보겠네.</span></span>
+              </section>
+              <div class="analysis-cards">
+                <article class="panel analysis-card" id="analysis-card-themes" hidden><div class="analysis-card-heading"><div><p class="eyebrow">RECURRING THEMES</p><h2>반복 소재</h2></div><span class="stat-icon lavender">▥</span></div><div id="theme-chart" class="chart-frame" aria-label="반복 소재 막대 그래프"></div><p class="chart-footnote">기록 속 자주 등장한 소재</p><p id="theme-chart-detail" class="chart-selection" role="status" aria-live="polite" hidden></p></article>
+                <article class="panel analysis-card" id="analysis-card-emotions" hidden><div class="analysis-card-heading"><div><p class="eyebrow">EMOTIONAL PATTERNS</p><h2>감정 흐름</h2></div><span class="stat-icon peach">◉</span></div><div id="emotion-chart" class="chart-frame pie-frame" aria-label="감정 비율 원 그래프"></div><p class="chart-footnote" id="emotion-legend"></p><p id="emotion-chart-detail" class="chart-selection" role="status" aria-live="polite" hidden></p></article>
+                <article class="panel analysis-card" id="analysis-card-evolution" hidden><div class="analysis-card-heading"><div><p class="eyebrow">DREAM EVOLUTION</p><h2>꿈의 변화</h2></div><span class="stat-icon mint">↗</span></div><div id="evolution-chart" class="chart-frame" aria-label="기간별 꿈 기록 꺾은선 그래프"></div><p class="chart-footnote">날짜별 꿈 기록 수</p><p id="evolution-chart-detail" class="chart-selection" role="status" aria-live="polite" hidden></p></article>
+              </div>
+            </section>
+            <div class="notice-box"><span>ⓘ</span><p>분석은 꿈을 돌아보는 참고 의견이며 전문적인 심리 상담이나 진단이 아닙니다. AI 분석은 기록 내용에 따라 달라질 수 있어요.</p></div>
+          </section>
+
+          <section class="view" id="view-interpretation">
+            <div class="page-heading interpretation-heading"><p class="eyebrow">AI DREAM COMPANION</p><h1>AI 해몽</h1><p>묘월은 으슥한 숲에 사는 고양이예요. 사실 다른 세계의 대마법사가 죽을 날이 머지않은 고양이의 몸에 깃들어 새 삶을 얻었답니다. 지금은 그 몸을 알뜰히 돌보며 건강하게 지내고 있지요.<br />밤의 사자인 묘월과 함께 상징과 감정의 여러 가능성을 살펴보고, 떠오르는 생각을 이어가 보세요.</p></div>
+            <section class="panel chat-panel">
+              <div class="chat-intro"><svg class="cat-avatar" role="img" aria-label="마녀 고양이 묘월"><use href="#witch-cat"></use></svg><div><strong>묘월</strong><span>오래된 꿈의 길을 살피는 고양이 마녀</span></div><span id="chat-status" class="online-dot"><svg class="ai-state-icon" hidden aria-label="AI 연결 문제"><use href="#icon-ai-warning"></use></svg><span class="ai-status-text">별길을 살피고 있네</span></span></div>
+              <div class="chat-messages" id="chat-messages" aria-live="polite"><div class="message assistant-message"><svg class="cat-avatar message-avatar" role="img" aria-label="묘월"><use href="#witch-cat"></use></svg><div class="message-bubble">왔구나. 어떤 꿈을 꾸었는지 들려주게. 선명한 장면 하나만으로도 충분하네. 그때 마음에 남은 것이 무엇인지 함께 천천히 살펴보자꾸나.</div></div></div>
+              <form id="chat-form" class="chat-composer"><textarea id="chat-input" rows="1" maxlength="2000" placeholder="꿈에 대해 이야기해 주세요..." aria-label="꿈 이야기 입력"></textarea><button type="submit" class="send-button" aria-label="메시지 보내기">↑</button></form>
+              <p class="chat-disclaimer">AI의 해석은 자기 성찰을 돕기 위한 참고 의견이며, 전문적인 상담이나 진단이 아닙니다.</p>
+            </section>
+          </section>
+
+          <section class="view" id="view-archive">
+            <div class="page-heading archive-heading"><div><p class="eyebrow">YOUR COLLECTION</p><h1>내 기록</h1><p>키워드와 날짜로 찾아보고 원하는 순서로 정렬해 보세요.</p></div><button class="button button-primary" data-go="record">＋ 꿈 기록하기</button></div>
+            <section class="panel archive-panel">
+              <div class="archive-filters"><input id="archive-search" type="search" placeholder="제목·내용·감정 검색" aria-label="꿈 기록 검색" /><label>날짜 <input id="archive-date" type="date" /></label><select id="archive-sort" aria-label="정렬 순서"><option value="newest">최신 날짜순</option><option value="oldest">오래된 날짜순</option></select><button class="button button-soft" id="clear-archive-filters" type="button">초기화</button></div>
+              <div class="archive-toolbar"><span id="archive-count">전체 0개</span><button class="text-button" id="add-demo-data" type="button">샘플 기록 넣기</button></div>
+              <div id="archive-list" class="archive-list"></div>
+            </section>
+          </section>
+
+          <section class="view" id="view-profile">
+            <div class="page-heading"><p class="eyebrow">YOUR ACCOUNT</p><h1>마이페이지</h1><p>프로필, 비밀번호와 사이트 테마를 관리하세요.</p></div>
+            <div class="profile-layout">
+              <section class="panel profile-settings">
+                <h2>프로필 설정</h2>
+                <div class="avatar-editor"><button id="avatar-picker" class="avatar large-avatar" type="button" aria-label="프로필 사진 선택"><span id="profile-avatar">D</span></button><div><strong id="profile-account-name"></strong><p>사진을 눌러 프로필 이미지를 변경하세요.</p><input id="avatar-file" type="file" accept="image/png,image/jpeg,image/webp" hidden /></div></div>
+                <form id="profile-form"><label class="field-label" for="profile-nickname">닉네임</label><input id="profile-nickname" maxlength="32" required /><label class="field-label" for="profile-username">아이디</label><input id="profile-username" disabled /><label class="field-label" for="theme-select">테마 색상</label><select id="theme-select"><option value="lavender">라벤더</option><option value="ocean">오션 블루</option><option value="sage">세이지 그린</option><option value="rose">로즈</option><option value="midnight">미드나이트</option></select><div class="form-footer"><span id="profile-message" role="status"></span><button class="button button-primary" type="submit">변경 저장</button></div></form>
+              </section>
+              <section class="panel profile-settings"><h2>비밀번호 변경</h2><form id="password-form"><label class="field-label" for="old-password">현재 비밀번호</label><input id="old-password" type="password" autocomplete="current-password" required /><label class="field-label" for="new-password">새 비밀번호</label><input id="new-password" type="password" minlength="8" autocomplete="new-password" required /><label class="field-label" for="confirm-password">새 비밀번호 확인</label><input id="confirm-password" type="password" minlength="8" autocomplete="new-password" required /><p id="password-message" class="form-message" role="status"></p><button class="button button-outline" type="submit">비밀번호 변경</button></form></section>
+              <section class="panel profile-settings danger-zone"><h2>계정 관리</h2><p>로그아웃하거나 서비스를 탈퇴할 수 있습니다.</p><div class="account-actions"><button class="button button-outline" id="logout-button" type="button">로그아웃</button><button class="button button-danger" id="delete-account-button" type="button">회원 탈퇴</button></div></section>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <dialog id="mist-dialog" class="mist-dialog" aria-labelledby="mist-title" aria-describedby="mist-message">
+      <div class="mist-card">
+        <div class="mist-cloud-layer" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="mist-content">
+          <svg class="cat-avatar mist-avatar" role="img" aria-label="묘월"><use href="#witch-cat"></use></svg>
+          <span id="mist-wait-indicator" class="mist-wait-indicator" aria-hidden="true"></span>
+          <p class="eyebrow">DREAM PATH</p>
+          <h2 id="mist-title">안개가 길을 막았네</h2>
+          <p id="mist-message">안개가 짙어 꿈길을 살피기 어렵구나. 잠시 뒤 다시 말을 걸어주게.</p>
+          <button id="mist-dismiss" class="button button-soft" type="button" hidden>알겠어</button>
+        </div>
+      </div>
+    </dialog>
+    <dialog id="delete-account-dialog" class="confirm-dialog"><form method="dialog" id="delete-account-form"><button class="dialog-close" value="cancel" aria-label="닫기">×</button><p class="eyebrow">DELETE ACCOUNT</p><h2>계정을 삭제할까요?</h2><p>계정과 모든 꿈 기록은 복구할 수 없습니다. 계속하려면 비밀번호를 입력해 주세요.</p><label for="delete-password">비밀번호</label><input id="delete-password" type="password" autocomplete="current-password" required /><div class="dialog-actions"><button class="button button-outline" value="cancel">취소</button><button class="button button-danger" id="confirm-delete-account" value="default">계정 영구 삭제</button></div></form></dialog>
+    <script src="app.js"></script>
+  </body>
+</html>
